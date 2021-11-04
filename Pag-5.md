@@ -25,3 +25,20 @@ Exemple de înregistrări SRV:
 Tipurile de servicii (sau tipurile de înregistrare) sunt cel mai important concept atunci când se utilizeaza DNS Service Discovery. Un tip de serviciu constă dintr-un nume scurt (maximum 15 caractere) care specifică protocolul implementat de serviciu (prevăzut cu un underscore), urmat de un punct, urmat apoi de un nume care identifică protocolul de transport primar, care este fie „_tcp”, fie „_udp”. Tipurile de servicii trebuie înregistrate la dns-sd.org. O listă cu tipurile de servicii înregistrate în prezent, precum și informații despre cum se înregistreaza un nou tip de serviciu pot fi găsite pe site-ul web DNS-SD.
 
 Exemple de tipuri de servicii sunt „_daap._tcp” (Digital Audio Access Protocol, protocolul utilizat de partajarea muzicii iTunes), „_http._tcp” (server web) sau „_printer._tcp” pentru un serviciu de imprimare.
+
+## 2.4.3 Inregistrarea unui serviciu
+
+Înregistrarea unui serviciu este un proces în doi pași. În primul rând, o instanță de Poco::DNSSD::Service trebuie creată și inițializată corespunzător. Trebuie specificate cel puțin următoarele informații:
+ 
+* tipul serviciului (de exemplu, „_http._tcp”)
+* numărul portului serviciului.
+
+
+Pot fi specificate si alte informatii, cum ar fi:
+
+
+* numele serviciului, care este implicit numele mașinii gazdelor locale
+* interfața de rețea (prin indexul său de interfață), pe care va fi anunțat serviciul. Anunțarea serviciului pe toate interfețele este implicit (indicele interfeței este zero).
+* domeniul pe care va fi anunțat serviciul.
+*  numele de domeniu al gazdei care furnizează serviciul.
+
