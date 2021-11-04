@@ -1,4 +1,3 @@
-CUPRINS
 
 1.Context
 	 
@@ -18,6 +17,6 @@ CUPRINS
 	 
 2.4.3 Inregistrarea unui serviciu
 	 
-3. Referinte	 
+3.    Referinte	 
 
 
