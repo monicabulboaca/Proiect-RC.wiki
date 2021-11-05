@@ -4,20 +4,31 @@ DNS-SD permite clienților să descopere o listă denumită de instanțe de serv
 
 ## 2.4.1 SRV Record
 
-Înregistrarea SRV este o specificație a datelor din sistemul de nume de domeniu (DNS) care definește locația (adică numele gazdei și numărul portului) serverelor pentru serviciile specificate. Este folosit frecvent la configurarea SIP (Session Initiation Protocol – un protocol de comunicare care se ocupa cu comunicarea multimedia cum ar fi apelurile voce sau video) sau a unui alt serviciu terță parte.
+Înregistrarea SRV este o specificație a datelor din sistemul de nume de domeniu (DNS) care definește locația (adică numele gazdei și numărul portului) serverelor pentru serviciile specificate. Este folosit frecvent la configurarea SIP (Session Initiation Protocol – un protocol de comunicare care se ocupa cu comunicarea multimedia cum ar fi apelurile voce sau video) sau a unui alt serviciu.
 
 Serviciul de înregistrare SRV are următoarele componente:
 
-* 	service: nume simbolic al serviciului dorit.
-* 	proto: protocolul de transport al serviciului dorit; acesta este de obicei fie TCP, fie UDP.
-* 	name: numele de domeniu pentru care această înregistrare este validă, care se termină cu punct.
-*       TTL: câmpul standard DNS time to live
-*       IN: câmp standard DNS class (este mereu IN).
-*       SRV: tipul intrării (este mereu SRV).
-*       priority: prioritatea gazdei țintă, valoare mai mică înseamnă prioritate mai ridicată.
-*       weight: o valoare relativă pentru intrarile cu aceeași prioritate, o valoare mai mare în acest câmp reprezintă o șansă mai mare de a fi aleasă.
-*       port: portul TCP sau UDP unde serviciul va fi găsit.
-*       target: numele de gazdă al dispozitivului ce pune la dispoziție acel serviciu.
+* service: nume simbolic al serviciului dorit.
+
+* proto: protocolul de transport al serviciului dorit; acesta este de obicei fie TCP, fie UDP.
+
+* name: numele de domeniu pentru care această înregistrare este validă, care se termină cu punct
+
+* TTL: câmpul standard DNS time to live
+
+* IN: câmp standard DNS class (este mereu IN).
+
+* SRV: tipul intrării (este mereu SRV).
+
+* priority: prioritatea gazdei țintă, valoare mai mică înseamnă prioritate mai ridicată.
+
+* weight: o valoare relativă pentru intrarile cu aceeași prioritate, o valoare mai mare în acest câmp reprezintă o șansă mai mare de a fi aleasă.
+
+* port: portul TCP sau UDP unde serviciul va fi găsit.
+
+* target: numele de gazdă al dispozitivului ce pune la dispoziție acel serviciu.
+
+
 
 O intrare de tip SRV are forma:
 	_service._proto.name. TTL class SRV priority weight port target.
