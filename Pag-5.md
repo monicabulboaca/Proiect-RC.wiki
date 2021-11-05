@@ -11,7 +11,7 @@ Serviciul de înregistrare SRV are următoarele componente:
 * 	service: nume simbolic al serviciului dorit.
 * 	proto: protocolul de transport al serviciului dorit; acesta este de obicei fie TCP, fie UDP.
 * 	name: numele de domeniu pentru care această înregistrare este validă, care se termină cu punct.
-* 	TTL: câmpul standard DNS time to live
+*       TTL: câmpul standard DNS time to live
 *       IN: câmp standard DNS class (este mereu IN).
 *       SRV: tipul intrării (este mereu SRV).
 *       priority: prioritatea gazdei țintă, valoare mai mică înseamnă prioritate mai ridicată.
