@@ -14,11 +14,11 @@ Serviciul de înregistrare SRV are următoarele componente:
 * 	TTL: câmpul standard DNS time to live
 
 O intrare de tip SRV are forma:
-	_service._proto.name. TTL class SRV priority weight port target.
+*	_service._proto.name. TTL class SRV priority weight port target.
 
 Exemple de înregistrări SRV:
-	_sip._tcp.example.com.   3600 IN    SRV 10  60  5060 bigbox.example.com.
-	_xmpp._tcp.example.com. 86400 IN SRV 10 5 5223 server.example.com.
+*	_sip._tcp.example.com.   3600 IN    SRV 10  60  5060 bigbox.example.com. ; 
+*	_xmpp._tcp.example.com. 86400 IN SRV 10 5 5223 server.example.com.
 
 ## 2.4.2 Tipuri de servicii
 
