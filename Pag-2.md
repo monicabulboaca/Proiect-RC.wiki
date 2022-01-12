@@ -9,6 +9,8 @@ Zero-config este alcătuită din 3 tehnologii principale:
 *	distribuirea și rezoluția automată a hostaname-urilor computerului;
 *	localizarea automată a serviciilor de rețea.
 
+https://www.google.com/url?sa=i&url=http%3A%2F%2Fliu.diva-portal.org%2Fsmash%2Fget%2Fdiva2%3A570004%2FFULLTEXT01&psig=AOvVaw17ygxAA6oWsgN74SH7NzhH&ust=1642105883720000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKip_aKHrfUCFQAAAAAdAAAAABAD
+
 Avantajele zero-config:
 
 * 	siguranța că software-ul sau hardware-ul va avea intotdeauna un IP functional;
