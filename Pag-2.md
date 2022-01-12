@@ -9,7 +9,7 @@ Zero-config este alcătuită din 3 tehnologii principale:
 *	distribuirea și rezoluția automată a hostaname-urilor computerului;
 *	localizarea automată a serviciilor de rețea.
 
-https://freemindtronic.com/wp-content/uploads/2021/06/evidns_zeroconf_dns-sd_mdns_freemindtronic_andorra.jpg
+![](https://freemindtronic.com/wp-content/uploads/2021/06/evidns_zeroconf_dns-sd_mdns_freemindtronic_andorra.jpg)
 
 Avantajele zero-config:
 
