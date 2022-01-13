@@ -18,6 +18,6 @@
 
 *2.Functii utilizate*
 
-new_socket() ---> folosita la crearea unui socket nou  
+new_socket() ---> folosita la crearea unui socket nou&nbsp
 
 2.ceva  
