@@ -6,3 +6,4 @@
 * https://support.dnsimple.com/articles/srv-record/
 * https://en.wikipedia.org/wiki/Multicast_DNS
 * http://www.dns-sd.org/
+* https://github.com/scop/python-zeroconf/blob/master/zeroconf.py
