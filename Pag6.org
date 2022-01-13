@@ -18,6 +18,5 @@
 
 *2.Functii utilizate*
 
-* ew_socket() ---> folosita la crearea unui socket nou
-
-* ceva
+new_socket() ---> folosita la crearea unui socket nou  
+2.ceva  
