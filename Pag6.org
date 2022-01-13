@@ -18,5 +18,5 @@
 
 *2.Functii utilizate *
 
-* new_socket() ---> creare socket nou
+new_socket() ---> creare socket nou
 
