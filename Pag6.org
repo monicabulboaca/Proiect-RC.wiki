@@ -1,6 +1,4 @@
-*IMPLEMENTARE*
- 
-*1.Interfata*
+ *1.Interfata*
 
 [[https://i.postimg.cc/MG4FXPmH/1.png]]
 
