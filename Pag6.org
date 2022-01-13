@@ -19,4 +19,5 @@
 *2.Functii utilizate*
 
 new_socket() ---> folosita la crearea unui socket nou  
+
 2.ceva  
