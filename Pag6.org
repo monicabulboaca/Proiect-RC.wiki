@@ -1,4 +1,4 @@
- * *IMPLEMENTARE*
+ ** IMPLEMENTARE
 
 1.Interfata
 
