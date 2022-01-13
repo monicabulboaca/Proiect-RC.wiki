@@ -1,2 +1,2 @@
 IMPLEMENTARE
-![](https://imageupload.io/i/EZe9Dp54yZ)
+![](https://postimg.cc/nj4xXqNF)
