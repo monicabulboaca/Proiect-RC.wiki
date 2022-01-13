@@ -17,7 +17,6 @@
 [[https://i.postimg.cc/cC2nq3Rv/7.png]]
 
 *2.Functii utilizate *
+
 * new_socket() ---> creare socket nou
 
-#+END_QUOTE
-new socket()
