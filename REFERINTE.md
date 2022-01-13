@@ -7,4 +7,4 @@
 * https://en.wikipedia.org/wiki/Multicast_DNS
 * http://www.dns-sd.org/
 * https://github.com/scop/python-zeroconf/blob/master/zeroconf.py
-*'Zero Configuration Networking: The Definitive Guide' by Stuart Cheshire, Daniel H. Steinberg
+* 'Zero Configuration Networking: The Definitive Guide' by Stuart Cheshire, Daniel H. Steinberg
