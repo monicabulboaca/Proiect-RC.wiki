@@ -16,7 +16,7 @@
 
 [[https://i.postimg.cc/cC2nq3Rv/7.png]]
 
-*2.Functii utilizate *
+*2.Functii utilizate*
 
-new_socket() ---> creare socket nou
-
+1.new_socket() ---> folosita la crearea unui socket nou
+2.
