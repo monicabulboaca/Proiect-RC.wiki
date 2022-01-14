@@ -42,8 +42,6 @@ Avem posibilitatea de a afla si IP-ul unui hostname din reteaua locala prin inse
 
 [[https://i.postimg.cc/cC2nq3Rv/7.png]]
 
-** Functionalitate
-
 
 ** Clase folosite:
 
