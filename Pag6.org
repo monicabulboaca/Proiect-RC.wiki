@@ -50,6 +50,14 @@
 
 -->DNSOutgoing : pachet de ieșire(QUERY) care prezinta functii precum add_question(se adaugă o întrebare), add_answer_at_time(se pune în pachet un răspuns dacă nu expiră pentru o anumită perioadă de timp), add_answer/authoritative/additional(se pune în pachet un răspuns), pack(se adaugă un câmp în pachet), write_byte/short/int/string/utf8(se scrie un tip de date în pachet BE), write_domain_name(se scrie numele domeniului în pachet), write_question, write_record, packet(se împachetează informațiile).
 
--->ServiceBrowser: generează informațiile pentru un serviciu de un anumit tip, cu funcții de update, run și cancel
+-->ServiceBrowser: generează informațiile pentru un serviciu de un anumit tip, cu functii de update, run și cancel
 
--->ServiceInfo: retine infoematii despre servicii, continand functii de set, get, update, request
+-->ServiceInfo: retine informatii despre servicii, continand functii de set, get, update, request
+
+-->Engine: restrictioneaza accesul de citire pe socket, permitand obiectelor ce urmeaza a primi date de pe socket sa fie refolosite
+
+-->Listener: receptioneaza ce tip de mesaj DNS este trimis si permite intrarea in cache-ul local a informaiilor
+
+-->Reaper : sterge intrarile expirate din cache
+
+-->Zeroconf : implementeaza zero-configuration mDNS-SD
