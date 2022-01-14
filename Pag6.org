@@ -1,4 +1,4 @@
-** INTERFATA
+** Interfata
 
            *CAUTARE SERVICII*
 
@@ -40,4 +40,9 @@
 [[https://i.postimg.cc/cC2nq3Rv/7.png]]
 
 ** Functionalitate
+
+
+* Clase folosite:
+
+* Cache_Local
 
