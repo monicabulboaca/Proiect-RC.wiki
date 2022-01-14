@@ -1,5 +1,8 @@
 ** Interfata
 
+In interfata este construita o caseta de output cu toate tipurile de servicii care se regasesc in reteaua locala(.local). Generarea output-ului se va face prin butonul 'Search service types'. Selectand tipul de serviciu, în urma apasarii butonului 'Search services of selected type' in output vor aparea mai multe informatii despre acel serviciu. Prin intermediul interfeței putem adăuga/elimina diferite servicii utilizand butoanele de 'Add service'(care ofera suport pentru introducerea datelor dupa apasare) si 'Remove Service'.
+Avem posibilitatea de a afla si IP-ul unui hostname din reteaua locala prin inserarea hostname-ului in caseta dedicata si apasand pe butonul 'Get IP Adress'. 
+
            *CAUTARE SERVICII*
 
 
