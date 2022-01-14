@@ -44,5 +44,5 @@
 
 ** Clase folosite:
 
--->Cache_Local
+-->Cache_Local: aici se pastreaza in memorie pachetele de intrare, cu posibilitatea de adaugare(add), steregre(remove), extragere(get)
 
