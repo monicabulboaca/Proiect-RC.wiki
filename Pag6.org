@@ -42,7 +42,7 @@
 ** Functionalitate
 
 
-* Clase folosite:
+** Clase folosite:
 
-* Cache_Local
+-->Cache_Local
 
